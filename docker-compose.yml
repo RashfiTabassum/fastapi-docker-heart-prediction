@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  heart-api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+
+
+#build: . → builds Docker image from Dockerfile in current folder.
+
+#ports: "8000:8000" → maps container port 8000 to your computer port 8000.
+
+#volumes: .:/app → optional, keeps your local code synced inside container (good for dev).
